@@ -1,0 +1,3 @@
+I have no idea about the specific project I'd like to working on, but for the technology I am interest in, I am looking for something like the 360 camera, which can help me explore the scenes in different views compare to the normal camera. With the help this camera, if we want to explore new scenes or monitor something like classroom, we can get rid of the limit of focal length. I worked on the project called Google Cardboard VR/AR, with the help of the 360 camera, I can use the 360 video instead the 360 photo we used before. 
+
+We can cover everything in the video. I may use the software like Final Cut Pro to edit the video to make adjust the light. Our goal is to cover everywhere on campus including inside the building, but that's really a long way to go.  
